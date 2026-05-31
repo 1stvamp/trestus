@@ -6,3 +6,8 @@ prime
 stage
 *.tar.bz2
 *.snap
+.swp
+build/
+dist/
+trestus.egg-info/
+trestus/__pycache__/
